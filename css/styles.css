@@ -40,22 +40,34 @@ a {
   font-family: "Open Sans", sans-serif;
 }
 
+/* Header */
+
 header {
   background-color: var(--background-primary);
 
   .header {
-    max-width: 70%;
+    width: 70%;
     margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 1rem 0;
 
-    a {
-      text-decoration: none;
+    .container-title {
+      display: flex;
+      align-items: center;
 
-      h2 {
-        color: var(--background-secondary);
+      a {
+        text-decoration: none;
+
+        h2 {
+          color: var(--background-secondary);
+        }
+      }
+
+      svg {
+        display: none;
+        color: var(--color-primary);
       }
     }
 
@@ -70,6 +82,7 @@ header {
           a {
             color: var(--color-primary);
             font-size: 1.1rem;
+            text-decoration: none;
 
             &:hover {
               color: var(--background-secondary);
@@ -101,6 +114,69 @@ header {
           color: var(--color-secondary);
           font-size: 0.9rem;
         }
+      }
+    }
+  }
+}
+
+/* Header móvil */
+
+@media screen and (max-width: 430px) {
+  header {
+    .header {
+      flex-direction: column;
+      gap: 1.5rem;
+      width: 100%;
+      animation: slideIn 0.3s ease forwards;
+
+      .container-title {
+        gap: 5rem;
+
+        a {
+          h2 {
+            font-size: 1.8rem;
+          }
+        }
+
+        svg {
+          display: block;
+          width: 2.4rem;
+          height: 2.4rem;
+          border: 1px solid var(--color-secondary);
+          padding: 0.3rem;
+          border-radius: 0.5rem;
+        }
+      }
+
+      nav {
+        width: 100%;
+        opacity: 0;
+        max-height: 0;
+        overflow: hidden;
+        transform: translateY(-10px);
+        transition: 0.3s ease-in-out;
+
+        ul {
+          flex-direction: column;
+          text-align: start;
+          padding-left: 1rem;
+
+          li {
+            a {
+              font-size: 1.5rem;
+            }
+          }
+        }
+      }
+
+      .active {
+        opacity: 1;
+        max-height: 500px;
+        transform: translateY(0);
+      }
+
+      .buscador {
+        display: none;
       }
     }
   }
