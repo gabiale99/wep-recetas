@@ -133,7 +133,7 @@ header {
       animation: slideIn 0.3s ease forwards;
 
       .container-title {
-        gap: 5rem;
+        gap: 2rem;
 
         a {
           h2 {
@@ -267,6 +267,23 @@ main {
       width: 33rem;
       border-radius: 1rem;
       box-shadow: 0 5px 15px -4px var(--shadow);
+    }
+  }
+}
+
+/* Main móvil */
+
+@media screen and (max-width: 430px) {
+  .section-1 {
+    flex-direction: column;
+    gap: 2em;
+    width: 90%;
+    padding: 2rem 0;
+
+    .container-hero-img {
+      img {
+        width: 100%;
+      }
     }
   }
 }
