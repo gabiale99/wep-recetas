@@ -181,3 +181,12 @@ header {
     }
   }
 }
+
+@media screen and (min-width: 431px) and (max-width: 1024px) {
+  header {
+    .header {
+      width: 100%;
+      padding: 1rem 1rem;
+    }
+  }
+}
