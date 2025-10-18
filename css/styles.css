@@ -2,6 +2,7 @@
   --background-primary: #faf9f7;
   --background-primary-secondary: #f7f2f0;
   --background-secondary: #d96a42;
+  --background-secondary-hover: #d57b5b;
 
   --background-buscador: #e8e2dc;
 
@@ -14,6 +15,8 @@
 
   --background-medio: #fffbeb;
   --color-medio: #e07000;
+
+  --shadow: rgba(0, 0, 0, 0.3);
 }
 
 @import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
@@ -187,6 +190,83 @@ header {
     .header {
       width: 100%;
       padding: 1rem 1rem;
+    }
+  }
+}
+
+/* Main */
+
+main {
+  background-color: var(--background-primary-secondary);
+}
+
+.section-1 {
+  width: 70%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+  padding: 6rem 0;
+
+  .container-hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    h1 {
+      font-size: 2.25rem;
+
+      span {
+        color: var(--background-secondary);
+      }
+    }
+
+    p {
+      font-size: 1.125rem;
+      color: var(--color-secondary);
+      line-height: 1.4;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container-hero-button {
+      display: flex;
+      gap: 1rem;
+
+      .button-1 {
+        background-color: var(--background-secondary);
+        color: var(--color-white);
+        padding: 1rem 1.5rem;
+        border-radius: 0.8rem;
+        transition: 0.3s ease-in-out;
+        border: 1px solid transparent;
+
+        &:hover {
+          background-color: var(--background-secondary-hover);
+        }
+      }
+
+      .button-2 {
+        padding: 1rem 1.5rem;
+        color: var(--background-secondary);
+        border: 1px solid var(--background-secondary);
+        border-radius: 0.8rem;
+
+        &:hover {
+          background-color: #dcc9c050;
+        }
+      }
+    }
+  }
+
+  .container-hero-img {
+    img {
+      width: 33rem;
+      border-radius: 1rem;
+      box-shadow: 0 5px 15px -4px var(--shadow);
     }
   }
 }
