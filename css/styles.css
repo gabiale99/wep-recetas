@@ -185,6 +185,8 @@ header {
   }
 }
 
+/* Main tablet */
+
 @media screen and (min-width: 431px) and (max-width: 1024px) {
   header {
     .header {
@@ -277,6 +279,22 @@ main {
   .section-1 {
     flex-direction: column;
     gap: 2em;
+    width: 90%;
+    padding: 2rem 0;
+
+    .container-hero-img {
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+
+/* Main tablet */
+
+@media screen and (min-width: 431px) and (max-width: 1024px) {
+  .section-1 {
+    flex-direction: column;
     width: 90%;
     padding: 2rem 0;
 
